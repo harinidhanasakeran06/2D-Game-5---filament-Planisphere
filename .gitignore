@@ -1,1 +1,6 @@
-# OS / editor\n.DS_Store\nThumbs.db\n.vscode/\n\n# Logs\n*.log\n\n# Dependencies and builds (if added later)\nnode_modules/\ndist/\n
+node_modules/
+dist/
+.env
+.vscode/
+.DS_Store
+Thumbs.db

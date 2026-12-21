@@ -1,31 +1,35 @@
-# G1444: Filament Planisphere — Expanded Project
+# G1444: Filament Planisphere
 
-This package includes the playable HTML5 Canvas game plus a larger multi-folder project layout for editing and future development in VS Code.
+A 2D HTML5 Canvas action-puzzle game.
 
-## Run
-1. Extract this ZIP.
-2. Open the folder in VS Code.
-3. Install Live Server extension.
-4. Right-click root `index.html` → Open with Live Server.
+## Features
 
-## Play controls
-- Mouse click wheel: select and rotate
-- Left / Right Arrow: rotate selected wheel
-- Space: confirm match
-- R: restart
-- 1 / 2: switch level
+- Two playable levels
+- Star-wheel rotation
+- Constellation matching
+- Move-budget system
+- Anode heat system
+- Portal activation
+- Timer challenge
+- Keyboard and mouse controls
+- Win and lose conditions
+- Restart system
+- Sound effects
 
-## Project structure
-- `index.html`, `css/`, `js/` — current playable version
-- `assets/images/`, `assets/sprites/`, `assets/audio/`, `assets/fonts/` — media folders
-- `src/core/` — game manager and event bus starters
-- `src/entities/` — wheel, portal, and anode models
-- `src/systems/` — heat, move budget, timer, constellation helpers
-- `src/scenes/` — scene architecture starters
-- `src/utils/` — math and random helpers
-- `src/data/` — JSON level and constellation data
-- `docs/` — design and controls documentation
-- `tests/` — test planning
-- `tools/` — development helper scripts
+## Run the game
 
-**Important:** The `src/` modules are organized starter/reference files for expanding the game. The currently playable code runs from the root `js/` folder and does not import every `src/` file yet.
+1. Open this folder in VS Code.
+2. Install the Live Server extension.
+3. Right-click index.html.
+4. Select Open with Live Server.
+5. Click Start Level 1.
+
+## Controls
+
+- Left Arrow: Rotate wheel backward
+- Right Arrow: Rotate wheel forward
+- Space: Check constellation
+- R: Restart
+- 1: Level 1
+- 2: Level 2
+- Mouse: Select and rotate wheel
