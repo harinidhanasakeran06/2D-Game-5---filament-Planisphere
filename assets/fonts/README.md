@@ -1,1 +1,5 @@
-Place licensed web fonts here and reference them from css/style.css.
+# Font Assets
+
+Custom fonts may be added here.
+
+The current game uses Segoe UI and Arial fallback fonts.

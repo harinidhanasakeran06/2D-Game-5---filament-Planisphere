@@ -1,1 +1,5 @@
-Place backgrounds, laboratory textures, and portal artwork here. The game currently draws its visuals directly on Canvas.
+# Image Assets
+
+This folder is reserved for background and UI images.
+
+The current game graphics are rendered using HTML5 Canvas.
