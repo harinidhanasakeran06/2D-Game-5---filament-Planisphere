@@ -1,1 +1,27 @@
-export class MoveBudget { constructor(moves=8){this.start=moves;this.remaining=moves;} spend(){if(this.remaining<=0)return false;this.remaining--;return true;} refund(n=1){this.remaining=Math.min(this.start,this.remaining+n);} reset(moves=this.start){this.start=moves;this.remaining=moves;} }\n
+export class MoveBudget {
+    constructor(amount) {
+        this.max = amount;
+        this.left = amount;
+    }
+
+    spend() {
+        if (this.left <= 0) {
+            return false;
+        }
+
+        this.left--;
+        return true;
+    }
+
+    refund(amount = 1) {
+        this.left = Math.min(
+            this.max,
+            this.left + amount
+        );
+    }
+
+    reset(amount = this.max) {
+        this.max = amount;
+        this.left = amount;
+    }
+}
