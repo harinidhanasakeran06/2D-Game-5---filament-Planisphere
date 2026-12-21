@@ -1,10 +1,60 @@
-const $=id=>document.getElementById(id);
-export const ui={canvas:$('gameCanvas'),overlay:$('overlay'),overlayTitle:$('overlayTitle'),overlayText:$('overlayText'),startBtn:$('startBtn'),restartBtn:$('restartBtn'),soundBtn:$('soundBtn'),levelName:$('levelName'),levelTag:$('levelTag'),objective:$('objective'),movesValue:$('movesValue'),heatValue:$('heatValue'),matchesValue:$('matchesValue'),portalsValue:$('portalsValue'),targetStars:$('targetStars'),targetHint:$('targetHint'),statusText:$('statusText'),logList:$('logList')};
-export function updateHUD(state,level){
- ui.levelName.textContent=level.name;ui.levelTag.textContent=level.tag;ui.objective.textContent=level.description;
- ui.movesValue.textContent=state.moves;ui.heatValue.textContent=`${Math.round(state.heat)}%`;ui.heatValue.style.color=state.heat>70?'#ff6eaa':'#ffcf69';
- ui.matchesValue.textContent=state.matches;ui.portalsValue.textContent=`${state.portals} / ${level.required}`;
- ui.targetStars.innerHTML=level.target.map(()=>'<span></span>').join('');
- ui.targetHint.textContent=level.timeLimit?`Time remaining: ${Math.ceil(state.timeLeft)}s • Match the pattern exactly to refund a move.`:'Exact matches refund one move. Avoid overheating the anodes.';
+const $ = id => document.getElementById(id);
+
+export const ui = {
+    canvas: $("gameCanvas"),
+    overlay: $("overlay"),
+    title: $("overlayTitle"),
+    text: $("overlayText"),
+    start: $("startBtn"),
+    restart: $("restartBtn"),
+    sound: $("soundBtn"),
+    level: $("levelName"),
+    tag: $("levelTag"),
+    objective: $("objective"),
+    moves: $("movesValue"),
+    heat: $("heatValue"),
+    matches: $("matchesValue"),
+    portals: $("portalsValue"),
+    stars: $("targetStars"),
+    hint: $("targetHint"),
+    status: $("statusText"),
+    log: $("logList")
+};
+
+export function hud(state, level) {
+    ui.level.textContent = level.name;
+    ui.tag.textContent = level.tag;
+
+    ui.objective.textContent = level.timer
+        ? `Dual portal challenge. Finish before ${level.timer}s.`
+        : "Align a constellation to activate a sky portal.";
+
+    ui.moves.textContent = state.moves;
+    ui.heat.textContent = state.heat + "%";
+
+    ui.heat.style.color =
+        state.heat > 70 ? "#ff6eaa" : "#ffcf69";
+
+    ui.matches.textContent = state.matches;
+
+    ui.portals.textContent =
+        `${state.portals} / ${level.required}`;
+
+    ui.stars.innerHTML = level.target
+        .map(() => "<span></span>")
+        .join("");
+
+    ui.hint.textContent =
+        "Rotate selected wheel, then press Space to check exact alignment.";
 }
-export function log(message){const li=document.createElement('li');li.textContent=message;ui.logList.prepend(li);while(ui.logList.children.length>7)ui.logList.lastChild.remove();}
+
+export function addLog(message) {
+    const li = document.createElement("li");
+    li.textContent = message;
+
+    ui.log.prepend(li);
+
+    while (ui.log.children.length > 8) {
+        ui.log.lastChild.remove();
+    }
+}
