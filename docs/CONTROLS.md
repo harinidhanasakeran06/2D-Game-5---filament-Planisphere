@@ -1,0 +1,1 @@
+# Controls\n\n- Mouse click: select and spin a wheel\n- Left Arrow: rotate counter-clockwise\n- Right Arrow: rotate clockwise\n- Space: confirm constellation match\n- R: restart current level\n- 1: load Level 1\n- 2: load Level 2\n

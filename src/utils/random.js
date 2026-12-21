@@ -1,0 +1,1 @@
+export const randomInt=(min,max)=>Math.floor(Math.random()*(max-min+1))+min; export const choose=list=>list[Math.floor(Math.random()*list.length)];\n

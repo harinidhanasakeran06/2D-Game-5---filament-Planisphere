@@ -1,0 +1,1 @@
+export class TimerSystem { constructor(seconds=0){this.remaining=seconds;this.enabled=seconds>0;} update(dt){if(this.enabled)this.remaining=Math.max(0,this.remaining-dt);return this.remaining===0&&this.enabled;} reset(seconds){this.remaining=seconds;this.enabled=seconds>0;} }\n

@@ -1,0 +1,1 @@
+// Lightweight event bus for future systems and scene communication.\nexport class EventBus { constructor(){this.listeners={};} on(name,fn){(this.listeners[name] ||= []).push(fn);} emit(name,data){(this.listeners[name]||[]).forEach(fn=>fn(data));} off(name,fn){this.listeners[name]=(this.listeners[name]||[]).filter(x=>x!==fn);} }\n

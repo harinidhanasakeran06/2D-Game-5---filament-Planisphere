@@ -1,0 +1,1 @@
+export function normalizePattern(pattern){return [...pattern].sort((a,b)=>a-b);} export function matchesPattern(current,target){return normalizePattern(current).join(':')===normalizePattern(target).join(':');}\n

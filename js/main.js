@@ -1,0 +1,2 @@
+import {Game} from './game.js';import {setupInput} from './input.js';import {ui} from './ui.js';
+const game=new Game();setupInput(ui.canvas,game);ui.restartBtn.addEventListener('click',()=>game.restart());ui.soundBtn.addEventListener('click',()=>{const enabled=game.audio.toggle();ui.soundBtn.textContent=`♫ Sound: ${enabled?'On':'Off'}`});ui.startBtn.addEventListener('click',()=>game.start());

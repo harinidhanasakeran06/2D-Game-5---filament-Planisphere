@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G1444: Filament Planisphere</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div><p class="eyebrow">VACUUM TUBE LABORATORY // PROJECT G1444</p><h1>Filament <span>Planisphere</span></h1></div>
+      <div class="top-actions"><button id="restartBtn" class="small-btn">↻ Restart</button><button id="soundBtn" class="small-btn">♫ Sound: Off</button></div>
+    </header>
+    <main class="layout">
+      <section class="game-frame">
+        <div class="canvas-wrap"><canvas id="gameCanvas" width="960" height="600" aria-label="Filament Planisphere game board"></canvas>
+          <div id="overlay" class="overlay">
+            <div class="overlay-card"><p class="eyebrow">MISSION BRIEFING</p><h2 id="overlayTitle">Align the stars.<br>Open the portal.</h2><p id="overlayText">Spin the star-wheel masks to match the target constellation. Exact matches refund a move. Don't overheat the glass anodes.</p><button id="startBtn" class="primary-btn">Start Level 1</button></div>
+          </div>
+        </div>
+        <div class="canvas-footer"><span id="statusText">SYSTEM READY</span><span>Mouse click / Arrow keys / Space</span></div>
+      </section>
+      <aside class="side-panel">
+        <div class="panel-section"><p class="eyebrow">MISSION STATUS</p><div class="level-line"><h2 id="levelName">Level 1</h2><span id="levelTag" class="tag">GUIDED</span></div><p id="objective">Reveal the first constellation to activate the sky portal.</p></div>
+        <div class="stats-grid"><div class="stat"><label>MOVES LEFT</label><strong id="movesValue">8</strong></div><div class="stat"><label>ANODE HEAT</label><strong id="heatValue">0%</strong></div><div class="stat"><label>EXACT MATCHES</label><strong id="matchesValue">0</strong></div><div class="stat"><label>PORTALS</label><strong id="portalsValue">0 / 1</strong></div></div>
+        <div class="panel-section"><p class="eyebrow">TARGET CONSTELLATION</p><div id="targetStars" class="target-stars"></div><p id="targetHint" class="hint">Rotate the wheel until its star pattern matches the target.</p></div>
+        <div class="panel-section"><p class="eyebrow">CONTROLS</p><ul class="controls"><li><kbd>←</kbd> <kbd>→</kbd> Rotate selected wheel</li><li><kbd>Click</kbd> Select a wheel</li><li><kbd>Space</kbd> Confirm spin / match</li><li><kbd>R</kbd> Restart level</li><li><kbd>1</kbd> / <kbd>2</kbd> Select level</li></ul></div>
+        <div class="panel-section log-section"><p class="eyebrow">LAB LOG</p><ul id="logList"><li>Planisphere powered on.</li></ul></div>
+      </aside>
+    </main>
+    <footer><span>G1444 // FILAMENT PLANISPHERE</span><span>2D HTML5 CANVAS • STAR-WHEEL ALIGNMENT SYSTEM</span></footer>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

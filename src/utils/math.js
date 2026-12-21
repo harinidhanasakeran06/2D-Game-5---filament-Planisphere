@@ -1,0 +1,1 @@
+export const clamp=(value,min,max)=>Math.max(min,Math.min(max,value)); export const distance=(x1,y1,x2,y2)=>Math.hypot(x2-x1,y2-y1); export const mod=(n,m)=>((n%m)+m)%m;\n

@@ -1,0 +1,1 @@
+# Contributing\n\nKeep game logic modular, use descriptive names, and test both levels in the browser after changes. Preserve keyboard controls and restart behavior. Avoid adding dependencies unless needed.\n

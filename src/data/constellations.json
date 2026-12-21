@@ -1,0 +1,22 @@
+{
+  "constellations": [
+    {
+      "id": "nursery-triad",
+      "name": "Nursery Triad",
+      "stars": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "split-sky",
+      "name": "Split Sky",
+      "stars": [
+        1,
+        3,
+        5
+      ]
+    }
+  ]
+}

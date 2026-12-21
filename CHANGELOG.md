@@ -1,0 +1,1 @@
+# Changelog\n\n## 1.1 — Expanded project structure\n- Added organized source architecture folders\n- Added entity and system starter modules\n- Added level and constellation data files\n- Added design, controls, and technical documentation\n- Added tests and tools folders\n

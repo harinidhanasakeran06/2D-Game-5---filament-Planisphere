@@ -1,0 +1,21 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "Star Nursery",
+      "difficulty": "guided",
+      "moves": 8,
+      "heatPerSpin": 9,
+      "portals": 1
+    },
+    {
+      "id": 2,
+      "name": "Split-Sky Array",
+      "difficulty": "hard",
+      "moves": 11,
+      "heatPerSpin": 14,
+      "portals": 2,
+      "timeLimit": 75
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+// Reusable star-wheel entity model for future refactoring.\nexport class StarWheel { constructor(id,x,y){this.id=id;this.x=x;this.y=y;this.rotation=0;this.selected=false;} rotate(step){this.rotation=(this.rotation+step+6)%6;} }\n

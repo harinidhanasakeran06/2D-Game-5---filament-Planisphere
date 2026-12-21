@@ -1,0 +1,1 @@
+export class MoveBudget { constructor(moves=8){this.start=moves;this.remaining=moves;} spend(){if(this.remaining<=0)return false;this.remaining--;return true;} refund(n=1){this.remaining=Math.min(this.start,this.remaining+n);} reset(moves=this.start){this.start=moves;this.remaining=moves;} }\n

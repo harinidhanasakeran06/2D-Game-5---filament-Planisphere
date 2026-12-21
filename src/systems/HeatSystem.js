@@ -1,0 +1,1 @@
+import {Anode} from '../entities/Anode.js';\nexport class HeatSystem { constructor(limit=100){this.anode=new Anode(limit);} spin(amount){return this.anode.addHeat(amount);} cool(amount){this.anode.cool(amount);} get heat(){return this.anode.heat;} reset(){this.anode.reset();} }\n

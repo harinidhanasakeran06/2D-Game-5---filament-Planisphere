@@ -1,0 +1,1 @@
+// Scene placeholder for future scene-based architecture.\nexport class LaboratoryScene { enter(){this.active=true;} exit(){this.active=false;} update(_dt){} render(_ctx){} }\n

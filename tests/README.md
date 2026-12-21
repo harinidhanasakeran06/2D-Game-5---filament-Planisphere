@@ -1,0 +1,1 @@
+# Tests\n\nThis folder is reserved for automated tests. Suggested test cases: move budget spend/refund, heat cap and cooling, exact constellation comparison, timer expiry, level reset, win and lose transitions.\n

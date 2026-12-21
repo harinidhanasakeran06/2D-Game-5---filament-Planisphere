@@ -1,0 +1,1 @@
+Optional sprite sheets for star wheels, vacuum tubes, anode indicators, and portal effects.

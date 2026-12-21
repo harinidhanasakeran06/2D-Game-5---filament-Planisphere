@@ -1,0 +1,1 @@
+// Menu scene placeholder. Current start and end overlays are in index.html.\nexport class MenuScene { enter(){this.active=true;} exit(){this.active=false;} }\n

@@ -1,0 +1,1 @@
+// Future modular game manager. The active game manager is currently js/game.js.\nexport class GameManager { constructor(){ this.currentScene = 'laboratory'; } setScene(name){ this.currentScene=name; } }\n

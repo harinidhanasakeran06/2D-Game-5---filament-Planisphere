@@ -1,0 +1,1 @@
+# Technical Overview\n\nThe project is a browser game using HTML5 Canvas and JavaScript ES modules. `src/` contains additional organized source modules for future expansion; the current playable build remains in the root `js/` folder. No bundler is required. Launch `index.html` through Live Server.\n

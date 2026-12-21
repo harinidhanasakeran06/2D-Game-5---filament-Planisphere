@@ -1,0 +1,1 @@
+Place backgrounds, laboratory textures, and portal artwork here. The game currently draws its visuals directly on Canvas.
