@@ -1,12 +1,66 @@
-export function setupInput(canvas,game){
- canvas.addEventListener('click',e=>{
-  const rect=canvas.getBoundingClientRect(),x=(e.clientX-rect.left)*canvas.width/rect.width,y=(e.clientY-rect.top)*canvas.height/rect.height;
-  if(y>165&&y<510){const count=game.level.wheels.length;const centers=game.getWheelCenters();let best=0,dist=Infinity;centers.forEach((c,i)=>{const d=Math.hypot(x-c.x,y-c.y);if(d<dist){dist=d;best=i;}});game.selectWheel(best);if(dist<150)game.spin(1);}
- });
- window.addEventListener('keydown',e=>{
-  if(['ArrowLeft','ArrowRight',' ','r','R','1','2'].includes(e.key))e.preventDefault();
-  if(e.key==='ArrowLeft')game.spin(-1);if(e.key==='ArrowRight')game.spin(1);
-  if(e.key===' ')game.confirmMatch();if(e.key==='r'||e.key==='R')game.restart();
-  if(e.key==='1')game.loadLevel(0);if(e.key==='2')game.loadLevel(1);
- });
+export function setupInput(canvas, game) {
+    canvas.addEventListener("click", event => {
+        const rect = canvas.getBoundingClientRect();
+
+        const x = (event.clientX - rect.left) * 960 / rect.width;
+        const y = (event.clientY - rect.top) * 600 / rect.height;
+
+        if (y > 180 && y < 490) {
+            const centers = game.centers();
+
+            let best = 0;
+            let distance = Infinity;
+
+            centers.forEach((point, index) => {
+                const d = Math.hypot(
+                    x - point.x,
+                    y - point.y
+                );
+
+                if (d < distance) {
+                    distance = d;
+                    best = index;
+                }
+            });
+
+            game.select(best);
+
+            if (distance < 150) {
+                game.spin(1);
+            }
+        }
+    });
+
+    window.addEventListener("keydown", event => {
+        if (
+            ["ArrowLeft", "ArrowRight", " ", "r", "R", "1", "2"]
+                .includes(event.key)
+        ) {
+            event.preventDefault();
+        }
+
+        if (event.key === "ArrowLeft") {
+            game.spin(-1);
+        }
+
+        if (event.key === "ArrowRight") {
+            game.spin(1);
+        }
+
+        if (event.key === " ") {
+            game.confirm();
+        }
+
+        if (event.key.toLowerCase() === "r") {
+            game.restart();
+        }
+
+        if (event.key === "1") {
+            game.load(0);
+        }
+
+        if (event.key === "2") {
+            game.load(1);
+        }
+    });
 }
